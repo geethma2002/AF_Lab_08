@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg, #fff0f3 0%, #ffccd5 100%);
+}
+
+#root {
+  min-height: 100vh;
+  text-align: center;
+}
